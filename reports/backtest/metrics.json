@@ -9,100 +9,100 @@
   "late_window": {
     "from": 2024,
     "to": 2026,
-    "sites": 767
+    "sites": 779
   },
-  "sites_in_both": 273,
+  "sites_in_both": 274,
   "predictors": [
     {
       "predictor": "model excess",
       "target": "late excess",
-      "spearman": 0.257
+      "spearman": 0.2489
     },
     {
       "predictor": "model excess, pooled",
       "target": "late excess",
-      "spearman": 0.2529
+      "spearman": 0.2445
     },
     {
       "predictor": "model excess, lower 95%",
       "target": "late excess",
-      "spearman": 0.2488
+      "spearman": 0.2412
     },
     {
       "predictor": "observed injury rate",
       "target": "late excess",
-      "spearman": 0.2636
+      "spearman": 0.2598
     },
     {
       "predictor": "observed injury rate, pooled",
       "target": "late excess",
-      "spearman": 0.2602
+      "spearman": 0.2565
     },
     {
       "predictor": "crash count",
       "target": "late excess",
-      "spearman": -0.0005
+      "spearman": 0.0012
     },
     {
       "predictor": "model excess",
       "target": "late injury rate",
-      "spearman": 0.2436
+      "spearman": 0.2367
     },
     {
       "predictor": "model excess, pooled",
       "target": "late injury rate",
-      "spearman": 0.2356
+      "spearman": 0.2284
     },
     {
       "predictor": "model excess, lower 95%",
       "target": "late injury rate",
-      "spearman": 0.2166
+      "spearman": 0.2107
     },
     {
       "predictor": "observed injury rate",
       "target": "late injury rate",
-      "spearman": 0.4542
+      "spearman": 0.4538
     },
     {
       "predictor": "observed injury rate, pooled",
       "target": "late injury rate",
-      "spearman": 0.4489
+      "spearman": 0.4486
     },
     {
       "predictor": "crash count",
       "target": "late injury rate",
-      "spearman": -0.0916
+      "spearman": -0.0869
     }
   ],
   "headline": {
-    "observed": 0.257,
-    "null_mean": 0.0012,
+    "observed": 0.2489,
+    "null_mean": -0.0015,
     "null_sd": 0.0607,
-    "null_p95": 0.1018,
-    "p_value": 0.001,
+    "null_p95": 0.0978,
+    "p_value": 0.0005,
     "permutations": 2000
   },
   "naive_headline": {
-    "observed": 0.2636,
-    "null_mean": 0.0008,
-    "null_sd": 0.0612,
-    "null_p95": 0.1001,
+    "observed": 0.2598,
+    "null_mean": 0.0003,
+    "null_sd": 0.0606,
+    "null_p95": 0.1012,
     "p_value": 0.0005,
     "permutations": 2000
   },
   "pooled_headline": {
-    "observed": 0.2529,
-    "null_mean": 0.0013,
-    "null_sd": 0.0608,
-    "null_p95": 0.0991,
+    "observed": 0.2445,
+    "null_mean": -0.0016,
+    "null_sd": 0.0605,
+    "null_p95": 0.0982,
     "p_value": 0.0005,
     "permutations": 2000
   },
   "pooled_naive_headline": {
-    "observed": 0.2602,
-    "null_mean": 0.0008,
-    "null_sd": 0.0611,
-    "null_p95": 0.0998,
+    "observed": 0.2565,
+    "null_mean": 0.0002,
+    "null_sd": 0.0604,
+    "null_p95": 0.1009,
     "p_value": 0.0005,
     "permutations": 2000
   },
@@ -115,130 +115,130 @@
   },
   "overlap": {
     "spearman_excess_vs_observed_rate": 0.7888,
-    "expected_rate_sd": 0.0794,
+    "expected_rate_sd": 0.0792,
     "expected_rate_min": 0.2002,
     "expected_rate_max": 0.6435,
-    "observed_rate_sd": 0.131
+    "observed_rate_sd": 0.1309
   },
   "deciles": [
     {
       "decile": 1,
       "sites": 28,
       "early_excess": -0.1615,
-      "late_excess": -0.0335,
-      "late_injury_rate": 0.444
+      "late_excess": -0.0331,
+      "late_injury_rate": 0.4436
     },
     {
       "decile": 2,
       "sites": 27,
       "early_excess": -0.0975,
-      "late_excess": 0.0051,
-      "late_injury_rate": 0.4836
+      "late_excess": 0.0055,
+      "late_injury_rate": 0.485
     },
     {
       "decile": 3,
       "sites": 27,
       "early_excess": -0.0624,
-      "late_excess": 0.0222,
-      "late_injury_rate": 0.5189
+      "late_excess": 0.0237,
+      "late_injury_rate": 0.5211
     },
     {
       "decile": 4,
-      "sites": 27,
-      "early_excess": -0.0336,
-      "late_excess": 0.0137,
-      "late_injury_rate": 0.473
+      "sites": 28,
+      "early_excess": -0.0332,
+      "late_excess": 0.016,
+      "late_injury_rate": 0.4782
     },
     {
       "decile": 5,
-      "sites": 28,
-      "early_excess": -0.0083,
-      "late_excess": 0.0314,
-      "late_injury_rate": 0.5307
+      "sites": 27,
+      "early_excess": -0.0078,
+      "late_excess": 0.0306,
+      "late_injury_rate": 0.5304
     },
     {
       "decile": 6,
       "sites": 27,
       "early_excess": 0.0173,
-      "late_excess": 0.0382,
-      "late_injury_rate": 0.543
+      "late_excess": 0.0371,
+      "late_injury_rate": 0.5432
     },
     {
       "decile": 7,
-      "sites": 27,
-      "early_excess": 0.048,
-      "late_excess": 0.02,
-      "late_injury_rate": 0.5101
+      "sites": 28,
+      "early_excess": 0.0485,
+      "late_excess": 0.0161,
+      "late_injury_rate": 0.5011
     },
     {
       "decile": 8,
       "sites": 27,
-      "early_excess": 0.0802,
-      "late_excess": 0.0219,
-      "late_injury_rate": 0.509
+      "early_excess": 0.0807,
+      "late_excess": 0.0231,
+      "late_injury_rate": 0.5144
     },
     {
       "decile": 9,
       "sites": 27,
       "early_excess": 0.1183,
-      "late_excess": 0.056,
-      "late_injury_rate": 0.5467
+      "late_excess": 0.0551,
+      "late_injury_rate": 0.547
     },
     {
       "decile": 10,
       "sites": 28,
       "early_excess": 0.1859,
-      "late_excess": 0.0658,
-      "late_injury_rate": 0.5696
+      "late_excess": 0.0645,
+      "late_injury_rate": 0.5687
     }
   ],
   "shortlist": {
     "top_n": 50,
     "still_above_expectation": 0.74,
-    "base_rate": 0.5751,
-    "lift": 1.287,
-    "mean_late_excess": 0.0526,
-    "mean_late_excess_rest": 0.0176
+    "base_rate": 0.5803,
+    "lift": 1.275,
+    "mean_late_excess": 0.0517,
+    "mean_late_excess_rest": 0.0175
   },
   "pooled_shortlist": {
     "top_n": 50,
     "still_above_expectation": 0.72,
-    "base_rate": 0.5751,
-    "lift": 1.252,
-    "mean_late_excess": 0.0563,
-    "mean_late_excess_rest": 0.0168
+    "base_rate": 0.5803,
+    "lift": 1.241,
+    "mean_late_excess": 0.0556,
+    "mean_late_excess_rest": 0.0166
   },
   "shrinkage": {
     "top_n_early_excess": 0.1501,
-    "top_n_late_excess": 0.0526,
-    "retained": 0.35
+    "top_n_late_excess": 0.0517,
+    "retained": 0.344
   },
   "pooled_fade": {
     "top_n_pooled_early_excess": 0.061,
-    "top_n_late_excess": 0.0563,
-    "retained": 0.923
+    "top_n_late_excess": 0.0556,
+    "retained": 0.91
   },
   "sensitivity": [
     {
       "split_year": 2023,
       "min_window_crashes": 15,
       "sites": 139,
-      "model_excess": 0.1822,
-      "observed_rate": 0.2085,
-      "model_excess_pooled": 0.172,
-      "observed_rate_pooled": 0.1855,
-      "p_value": 0.00998,
+      "model_excess": 0.1737,
+      "observed_rate": 0.2082,
+      "model_excess_pooled": 0.1636,
+      "observed_rate_pooled": 0.1841,
+      "p_value": 0.01397,
       "underpowered": false
     },
     {
       "split_year": 2023,
       "min_window_crashes": 20,
       "sites": 58,
-      "model_excess": 0.1394,
-      "observed_rate": 0.1461,
-      "model_excess_pooled": 0.1375,
-      "observed_rate_pooled": 0.129,
-      "p_value": 0.15369,
+      "model_excess": 0.1373,
+      "observed_rate": 0.1477,
+      "model_excess_pooled": 0.1349,
+      "observed_rate_pooled": 0.1295,
+      "p_value": 0.1497,
       "underpowered": false
     },
     {
@@ -250,67 +250,67 @@
     {
       "split_year": 2024,
       "min_window_crashes": 15,
-      "sites": 524,
-      "model_excess": 0.2702,
-      "observed_rate": 0.2867,
-      "model_excess_pooled": 0.2703,
-      "observed_rate_pooled": 0.286,
+      "sites": 527,
+      "model_excess": 0.2661,
+      "observed_rate": 0.285,
+      "model_excess_pooled": 0.2656,
+      "observed_rate_pooled": 0.2838,
       "p_value": 0.002,
       "underpowered": false
     },
     {
       "split_year": 2024,
       "min_window_crashes": 20,
-      "sites": 273,
-      "model_excess": 0.257,
-      "observed_rate": 0.2636,
-      "model_excess_pooled": 0.2529,
-      "observed_rate_pooled": 0.2602,
+      "sites": 274,
+      "model_excess": 0.2489,
+      "observed_rate": 0.2598,
+      "model_excess_pooled": 0.2445,
+      "observed_rate_pooled": 0.2565,
       "p_value": 0.002,
       "underpowered": false
     },
     {
       "split_year": 2024,
       "min_window_crashes": 25,
-      "sites": 149,
-      "model_excess": 0.2833,
-      "observed_rate": 0.2894,
-      "model_excess_pooled": 0.2681,
-      "observed_rate_pooled": 0.2732,
+      "sites": 150,
+      "model_excess": 0.2869,
+      "observed_rate": 0.2989,
+      "model_excess_pooled": 0.2719,
+      "observed_rate_pooled": 0.2829,
       "p_value": 0.002,
       "underpowered": false
     },
     {
       "split_year": 2025,
       "min_window_crashes": 15,
-      "sites": 490,
-      "model_excess": 0.2463,
-      "observed_rate": 0.2426,
-      "model_excess_pooled": 0.2383,
-      "observed_rate_pooled": 0.2346,
+      "sites": 499,
+      "model_excess": 0.2585,
+      "observed_rate": 0.2573,
+      "model_excess_pooled": 0.2474,
+      "observed_rate_pooled": 0.2475,
       "p_value": 0.002,
       "underpowered": false
     },
     {
       "split_year": 2025,
       "min_window_crashes": 20,
-      "sites": 246,
-      "model_excess": 0.2999,
-      "observed_rate": 0.241,
-      "model_excess_pooled": 0.2892,
-      "observed_rate_pooled": 0.2338,
+      "sites": 255,
+      "model_excess": 0.3032,
+      "observed_rate": 0.2354,
+      "model_excess_pooled": 0.2906,
+      "observed_rate_pooled": 0.2287,
       "p_value": 0.002,
       "underpowered": false
     },
     {
       "split_year": 2025,
       "min_window_crashes": 25,
-      "sites": 124,
-      "model_excess": 0.3168,
-      "observed_rate": 0.2813,
-      "model_excess_pooled": 0.302,
-      "observed_rate_pooled": 0.2646,
-      "p_value": 0.00399,
+      "sites": 128,
+      "model_excess": 0.31,
+      "observed_rate": 0.2899,
+      "model_excess_pooled": 0.2962,
+      "observed_rate_pooled": 0.2712,
+      "p_value": 0.002,
       "underpowered": false
     }
   ],
@@ -319,69 +319,69 @@
     "seeds": 5,
     "predictors": {
       "model excess": {
-        "mean": 0.2612,
-        "sd": 0.0067,
-        "min": 0.2522,
-        "max": 0.2688
+        "mean": 0.253,
+        "sd": 0.0058,
+        "min": 0.2454,
+        "max": 0.2598
       },
       "model excess, pooled": {
-        "mean": 0.258,
-        "sd": 0.0071,
-        "min": 0.2485,
-        "max": 0.2658
+        "mean": 0.2497,
+        "sd": 0.0063,
+        "min": 0.2419,
+        "max": 0.2568
       },
       "model excess, lower 95%": {
-        "mean": 0.2515,
-        "sd": 0.0053,
-        "min": 0.2438,
-        "max": 0.2567
+        "mean": 0.2436,
+        "sd": 0.0045,
+        "min": 0.237,
+        "max": 0.2483
       },
       "observed injury rate": {
-        "mean": 0.2643,
-        "sd": 0.0065,
-        "min": 0.2547,
-        "max": 0.2725
+        "mean": 0.2596,
+        "sd": 0.0061,
+        "min": 0.2503,
+        "max": 0.2671
       },
       "observed injury rate, pooled": {
-        "mean": 0.2609,
-        "sd": 0.0063,
-        "min": 0.2513,
-        "max": 0.2686
+        "mean": 0.2564,
+        "sd": 0.0058,
+        "min": 0.2473,
+        "max": 0.2634
       },
       "crash count": {
-        "mean": 0.0001,
-        "sd": 0.0027,
-        "min": -0.004,
-        "max": 0.0025
+        "mean": 0.0012,
+        "sd": 0.003,
+        "min": -0.0023,
+        "max": 0.0049
       }
     },
     "comparisons": {
       "pooling, model": {
         "mean": -0.0032,
         "sd": 0.0008,
-        "min": -0.0042,
-        "max": -0.002,
+        "min": -0.0043,
+        "max": -0.0022,
         "wins": 0
       },
       "model vs naive, pooled": {
-        "mean": -0.0029,
-        "sd": 0.004,
-        "min": -0.0073,
-        "max": 0.002,
-        "wins": 1
+        "mean": -0.0067,
+        "sd": 0.0047,
+        "min": -0.012,
+        "max": -0.0017,
+        "wins": 0
       },
       "model vs naive, raw": {
-        "mean": -0.0031,
-        "sd": 0.0037,
-        "min": -0.007,
-        "max": 0.0018,
-        "wins": 1
+        "mean": -0.0067,
+        "sd": 0.0045,
+        "min": -0.0119,
+        "max": -0.0015,
+        "wins": 0
       }
     }
   },
   "dataset": {
     "name": "collisions.parquet",
     "dataset_version": 5,
-    "built_at": "2026-11-23T19:18:42.981426+00:00"
+    "built_at": "2026-11-30T20:20:46.606495+00:00"
   }
 }

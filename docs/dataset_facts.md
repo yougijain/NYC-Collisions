@@ -7,17 +7,17 @@ describe the same build.
 
 | Measure | Value |
 |---|---|
-| Crash records | 675,775 |
-| Date range | 2020-01-01 to 2026-11-20 |
+| Crash records | 677,332 |
+| Date range | 2020-01-01 to 2026-11-27 |
 | Boroughs | 5 |
-| People injured | 351,233 |
-| People killed | 1,833 |
-| Crashes causing injury or death | 263,192 (39.0%) |
-| Records with coordinates | 92.6% |
+| People injured | 352,186 |
+| People killed | 1,836 |
+| Crashes causing injury or death | 263,913 (39.0%) |
+| Records with coordinates | 92.7% |
 | Records at a named intersection | 50.1% |
-| Borough known | 95.0% (73.5% at source) |
+| Borough known | 95.0% (73.6% at source) |
 | Dataset version | 5 |
-| Build timestamp | 2026-11-23T19:18:42.981426+00:00 |
+| Build timestamp | 2026-11-30T20:20:46.606495+00:00 |
 
 Source: [NYC Open Data - Motor Vehicle Collisions: Crashes (h9gi-nx95)](https://data.cityofnewyork.us/Public-Safety/Motor-Vehicle-Collisions-Crashes/h9gi-nx95).
-Generated 2026-11-23T19:23:30+00:00.
+Generated 2026-11-30T20:26:34+00:00.
