@@ -1,33 +1,33 @@
 factor,crashes,predicted_rate,observed_rate
-Pedestrian/Bicyclist/Other Pedestrian Error/Confusion,4893,0.8347,0.8392
+Pedestrian/Bicyclist/Other Pedestrian Error/Confusion,4908,0.8346,0.8392
 Not recorded,2825,0.825,0.8442
-Lost Consciousness,856,0.823,0.7979
-Illnes,739,0.7455,0.7091
-Failure To Yield Right-Of-Way,27882,0.7067,0.7333
-Traffic Control Disregarded,10331,0.627,0.6459
-Glare,717,0.6138,0.5983
-Passenger Distraction,1181,0.534,0.5766
-Unsafe Speed,13476,0.5178,0.5104
-View Obstructed/Limited,3995,0.5146,0.5354
-Brakes Defective,1520,0.4737,0.4678
-Driver Inattention/Distraction,93817,0.4467,0.4614
-Does Not Apply,85479,0.4387,0.3655
-Aggressive Driving/Road Rage,3252,0.4346,0.4121
-Outside Car Distraction,932,0.43,0.4099
-Following Too Closely,21755,0.4187,0.4506
-Reaction To Uninvolved Vehicle,4808,0.4095,0.4455
-Fell Asleep,1877,0.4064,0.3996
-Driver Inexperience,8350,0.4011,0.4023
-Alcohol Involvement,7489,0.4003,0.358
-Pavement Slippery,3068,0.3977,0.4218
-Turning Improperly,8756,0.3908,0.4036
-Other Vehicular,14387,0.3403,0.3733
+Lost Consciousness,859,0.823,0.7986
+Illnes,741,0.7452,0.7099
+Failure To Yield Right-Of-Way,27973,0.7071,0.7337
+Traffic Control Disregarded,10345,0.6271,0.6461
+Glare,720,0.6128,0.5986
+Passenger Distraction,1183,0.5343,0.5765
+Unsafe Speed,13492,0.518,0.5104
+View Obstructed/Limited,4009,0.5148,0.5355
+Brakes Defective,1521,0.4737,0.4681
+Driver Inattention/Distraction,94015,0.447,0.4617
+Does Not Apply,86516,0.4384,0.3657
+Aggressive Driving/Road Rage,3256,0.4346,0.4119
+Outside Car Distraction,935,0.4307,0.4107
+Following Too Closely,21780,0.4188,0.4507
+Reaction To Uninvolved Vehicle,4819,0.4097,0.4453
+Fell Asleep,1883,0.4068,0.3999
+Driver Inexperience,8373,0.4013,0.4021
+Alcohol Involvement,7508,0.4004,0.358
+Pavement Slippery,3074,0.3978,0.4216
+Turning Improperly,8776,0.3913,0.4046
+Other Vehicular,14459,0.3402,0.3733
 Tire Failure/Inadequate,623,0.3381,0.3355
-Unsafe Lane Changing,7476,0.3351,0.3791
-Steering Failure,918,0.3289,0.3159
-Obstruction/Debris,907,0.3197,0.3506
-Passing Or Lane Usage Improper,15449,0.2991,0.3249
+Unsafe Lane Changing,7480,0.3352,0.3791
+Steering Failure,921,0.3286,0.316
+Obstruction/Debris,911,0.3219,0.3535
+Passing Or Lane Usage Improper,15466,0.2992,0.3252
 Unspecified,76458,0.2976,0.3325
-Backing Unsafely,11220,0.2377,0.2429
-Passing Too Closely,12504,0.1503,0.1575
-Oversized Vehicle,1592,0.1421,0.1526
+Backing Unsafely,11232,0.238,0.2433
+Passing Too Closely,12526,0.1505,0.1577
+Oversized Vehicle,1597,0.1421,0.1522

@@ -2,7 +2,7 @@
   "dataset": {
     "name": "collisions.parquet",
     "dataset_version": 5,
-    "built_at": "2026-11-30T20:20:46.606495+00:00"
+    "built_at": "2026-12-07T20:51:39.147545+00:00"
   },
   "split": {
     "calibration_start": "2024-01-01",
@@ -20,10 +20,10 @@
       "injury_rate": 0.4405
     },
     "test": {
-      "rows": 162039,
+      "rows": 163712,
       "from": "2025-01-01",
-      "to": "2026-11-27",
-      "injury_rate": 0.4425
+      "to": "2026-12-04",
+      "injury_rate": 0.4427
     }
   },
   "model": {
@@ -57,86 +57,86 @@
       "injury_rate": 0.4405
     },
     "test": {
-      "rows": 162039,
+      "rows": 163712,
       "from": "2025-01-01",
-      "to": "2026-11-27",
-      "injury_rate": 0.4425
+      "to": "2026-12-04",
+      "injury_rate": 0.4427
     }
   },
   "metrics": {
     "Borough x hour base rate": {
-      "roc_auc": 0.542,
+      "roc_auc": 0.5422,
       "brier": 0.2505,
       "log_loss": 0.6947,
       "mean_predicted": 0.371,
-      "observed_rate": 0.4425
+      "observed_rate": 0.4427
     },
     "Gradient boosting (uncalibrated)": {
-      "roc_auc": 0.7972,
+      "roc_auc": 0.7974,
       "brier": 0.1837,
-      "log_loss": 0.5448,
-      "mean_predicted": 0.3905,
-      "observed_rate": 0.4425,
+      "log_loss": 0.5447,
+      "mean_predicted": 0.3907,
+      "observed_rate": 0.4427,
       "brier_skill_vs_baseline": 0.2667
     },
     "Gradient boosting": {
-      "roc_auc": 0.7972,
+      "roc_auc": 0.7974,
       "brier": 0.1804,
-      "log_loss": 0.5369,
-      "mean_predicted": 0.4487,
-      "observed_rate": 0.4425,
+      "log_loss": 0.5368,
+      "mean_predicted": 0.4488,
+      "observed_rate": 0.4427,
       "brier_skill_vs_baseline": 0.2798
     }
   },
   "feature_importance": [
     {
       "feature": "vehicle_2",
-      "auc_drop": 0.1002,
-      "sd": 0.0003
+      "auc_drop": 0.1003,
+      "sd": 0.001
     },
     {
       "feature": "factor_2",
-      "auc_drop": 0.0706,
-      "sd": 0.0005
+      "auc_drop": 0.0705,
+      "sd": 0.0003
     },
     {
       "feature": "vehicle_1",
-      "auc_drop": 0.0627,
-      "sd": 0.0004
+      "auc_drop": 0.0628,
+      "sd": 0.0005
     },
     {
       "feature": "factor_1",
-      "auc_drop": 0.0543,
-      "sd": 0.0006
+      "auc_drop": 0.0545,
+      "sd": 0.0008
     },
     {
       "feature": "road_class",
-      "auc_drop": 0.0356,
-      "sd": 0.0002
+      "auc_drop": 0.0355,
+      "sd": 0.0005
     },
     {
       "feature": "vehicle_count",
-      "auc_drop": 0.0061,
-      "sd": 0.0002
+      "auc_drop": 0.0062,
+      "sd": 0.0
     },
     {
       "feature": "borough",
-      "auc_drop": 0.0052,
+      "auc_drop": 0.0053,
       "sd": 0.0001
     },
     {
       "feature": "hour",
-      "auc_drop": 0.0045,
-      "sd": 0.0003
+      "auc_drop": 0.0047,
+      "sd": 0.0001
     },
     {
       "feature": "month",
-      "auc_drop": 0.0013,
+      "auc_drop": 0.0012,
       "sd": 0.0002
     },
     {
       "feature": "at_intersection",
-      "auc_drop": 0.001,
+      "auc_drop": 0.0011,
       "sd": 0.0001
     },
     {

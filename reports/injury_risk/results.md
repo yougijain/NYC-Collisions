@@ -10,15 +10,15 @@ model nor its calibration has seen.
 |---|---|---|---|
 | Train | 2020-01-01 to 2023-12-31 | 423,977 | 0.358 |
 | Calibration | 2024-01-01 to 2024-12-31 | 91,316 | 0.441 |
-| Test | 2025-01-01 to 2026-11-27 | 162,039 | 0.443 |
+| Test | 2025-01-01 to 2026-12-04 | 163,712 | 0.443 |
 
 ## Baseline against model
 
 | Predictor | ROC-AUC | Brier | Log loss | Mean predicted | Brier skill |
 |---|---|---|---|---|---|
-| Borough x hour base rate | 0.5420 | 0.2505 | 0.6947 | 0.371 | -- |
-| Gradient boosting (uncalibrated) | 0.7972 | 0.1837 | 0.5448 | 0.391 | +26.7% |
-| Gradient boosting | 0.7972 | 0.1804 | 0.5369 | 0.449 | +28.0% |
+| Borough x hour base rate | 0.5422 | 0.2505 | 0.6947 | 0.371 | -- |
+| Gradient boosting (uncalibrated) | 0.7974 | 0.1837 | 0.5447 | 0.391 | +26.7% |
+| Gradient boosting | 0.7974 | 0.1804 | 0.5368 | 0.449 | +28.0% |
 
 The observed injury rate on the test period is 0.443.
 
@@ -33,16 +33,16 @@ Test ROC-AUC lost when each feature is shuffled, 5 repeats.
 
 | Feature | AUC drop | SD |
 |---|---|---|
-| vehicle_2 | 0.1002 | 0.0003 |
-| factor_2 | 0.0706 | 0.0005 |
-| vehicle_1 | 0.0627 | 0.0004 |
-| factor_1 | 0.0543 | 0.0006 |
-| road_class | 0.0356 | 0.0002 |
-| vehicle_count | 0.0061 | 0.0002 |
-| borough | 0.0052 | 0.0001 |
-| hour | 0.0045 | 0.0003 |
-| month | 0.0013 | 0.0002 |
-| at_intersection | 0.0010 | 0.0001 |
+| vehicle_2 | 0.1003 | 0.0010 |
+| factor_2 | 0.0705 | 0.0003 |
+| vehicle_1 | 0.0628 | 0.0005 |
+| factor_1 | 0.0545 | 0.0008 |
+| road_class | 0.0355 | 0.0005 |
+| vehicle_count | 0.0062 | 0.0000 |
+| borough | 0.0053 | 0.0001 |
+| hour | 0.0047 | 0.0001 |
+| month | 0.0012 | 0.0002 |
+| at_intersection | 0.0011 | 0.0001 |
 | weekday | 0.0003 | 0.0001 |
 
 ## Calibration
