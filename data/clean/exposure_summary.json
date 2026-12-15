@@ -1,24 +1,24 @@
 {
-  "sites": 1349,
-  "sites_located": 1330,
-  "matched": 521,
-  "matched_share": 0.3917,
-  "named_both_streets": 229,
-  "median_metres": 75.7,
-  "median_vehicles_per_day": 13683,
-  "single_direction_counts": 415,
+  "sites": 1361,
+  "sites_located": 1342,
+  "matched": 524,
+  "matched_share": 0.3905,
+  "named_both_streets": 232,
+  "median_metres": 75.5,
+  "median_vehicles_per_day": 13671,
+  "single_direction_counts": 418,
   "median_count_age_years": 10,
   "oldest_count_year": 2007,
   "by_confidence": {
     "low": 240,
-    "medium": 227,
+    "medium": 230,
     "high": 54
   },
-  "median_harmful_per_million": 0.807,
-  "spearman_excess_vs_per_vehicle": 0.254,
+  "median_harmful_per_million": 0.802,
+  "spearman_excess_vs_per_vehicle": 0.261,
   "window": {
     "from": "2022-01-01",
-    "to": "2026-12-04"
+    "to": "2026-12-11"
   },
-  "window_days": 1798
+  "window_days": 1805
 }

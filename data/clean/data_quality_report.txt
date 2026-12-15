@@ -2,7 +2,7 @@
 NYC COLLISIONS DATA QUALITY REPORT
 ============================================================
 
-Total Records: 679,005
+Total Records: 680,627
 Total Columns: 24
 
 ------------------------------------------------------------
@@ -10,76 +10,76 @@ COLUMN-LEVEL METRICS
 ------------------------------------------------------------
 
 [FAIL] borough
-   Completeness: 73.62% (499,883 non-null, 179,122 null)
+   Completeness: 73.68% (501,486 non-null, 179,141 null)
 
 [FAIL] zip_code
-   Completeness: 69.78% (473,810 non-null, 205,195 null)
+   Completeness: 69.8% (475,078 non-null, 205,549 null)
 
 [WARN] latitude
-   Completeness: 92.67% (629,234 non-null, 49,771 null)
+   Completeness: 92.68% (630,805 non-null, 49,822 null)
 
 [WARN] longitude
-   Completeness: 92.67% (629,234 non-null, 49,771 null)
+   Completeness: 92.68% (630,805 non-null, 49,822 null)
 
 [FAIL] on_street_name
-   Completeness: 71.78% (487,390 non-null, 191,615 null)
+   Completeness: 71.77% (488,486 non-null, 192,141 null)
 
 [FAIL] cross_street_name
-   Completeness: 50.08% (340,046 non-null, 338,959 null)
+   Completeness: 50.1% (340,994 non-null, 339,633 null)
 
 [FAIL] off_street_name
-   Completeness: 28.22% (191,615 non-null, 487,390 null)
+   Completeness: 28.23% (192,141 non-null, 488,486 null)
 
 [OK] number_of_persons_injured
-   Completeness: 100.0% (679,005 non-null, 0 null)
+   Completeness: 100.0% (680,627 non-null, 0 null)
 
 [OK] number_of_persons_killed
-   Completeness: 100.0% (679,005 non-null, 0 null)
+   Completeness: 100.0% (680,627 non-null, 0 null)
 
 [OK] number_of_pedestrians_injured
-   Completeness: 100.0% (679,005 non-null, 0 null)
+   Completeness: 100.0% (680,627 non-null, 0 null)
 
 [OK] number_of_pedestrians_killed
-   Completeness: 100.0% (679,005 non-null, 0 null)
+   Completeness: 100.0% (680,627 non-null, 0 null)
 
 [OK] number_of_cyclist_injured
-   Completeness: 100.0% (679,005 non-null, 0 null)
+   Completeness: 100.0% (680,627 non-null, 0 null)
 
 [OK] number_of_cyclist_killed
-   Completeness: 100.0% (679,005 non-null, 0 null)
+   Completeness: 100.0% (680,627 non-null, 0 null)
 
 [OK] number_of_motorist_injured
-   Completeness: 100.0% (679,005 non-null, 0 null)
+   Completeness: 100.0% (680,627 non-null, 0 null)
 
 [OK] number_of_motorist_killed
-   Completeness: 100.0% (679,005 non-null, 0 null)
+   Completeness: 100.0% (680,627 non-null, 0 null)
 
 [OK] contributing_factor_vehicle_1
-   Completeness: 99.43% (675,135 non-null, 3,870 null)
+   Completeness: 99.43% (676,747 non-null, 3,880 null)
 
 [FAIL] contributing_factor_vehicle_2
-   Completeness: 77.2% (524,192 non-null, 154,813 null)
+   Completeness: 77.21% (525,512 non-null, 155,115 null)
 
 [FAIL] contributing_factor_vehicle_3
-   Completeness: 9.18% (62,333 non-null, 616,672 null)
+   Completeness: 9.17% (62,413 non-null, 618,214 null)
 
 [OK] collision_id
-   Completeness: 100.0% (679,005 non-null, 0 null)
+   Completeness: 100.0% (680,627 non-null, 0 null)
 
 [OK] vehicle_type_code_1
-   Completeness: 98.54% (669,092 non-null, 9,913 null)
+   Completeness: 98.54% (670,690 non-null, 9,937 null)
 
 [FAIL] vehicle_type_code_2
-   Completeness: 66.66% (452,625 non-null, 226,380 null)
+   Completeness: 66.66% (453,706 non-null, 226,921 null)
 
 [FAIL] vehicle_type_code_3
-   Completeness: 8.51% (57,783 non-null, 621,222 null)
+   Completeness: 8.51% (57,921 non-null, 622,706 null)
 
 [OK] crash_datetime
-   Completeness: 100.0% (679,005 non-null, 0 null)
+   Completeness: 100.0% (680,627 non-null, 0 null)
 
-[WARN] borough_resolved
-   Completeness: 94.99% (644,987 non-null, 34,018 null)
+[OK] borough_resolved
+   Completeness: 95.0% (646,596 non-null, 34,031 null)
 
 ------------------------------------------------------------
 DATA VALIDATION CHECKS
@@ -87,20 +87,20 @@ DATA VALIDATION CHECKS
 
 [OK] Crash DateTime NULL Check: 0 NULL values (Expected: 0)
 [OK] Duplicate Collision IDs: 0 (Expected: 0)
-[OK] Date Range: 2020-01-01 00:00:00 to 2026-12-04 23:54:00
+[OK] Date Range: 2020-01-01 00:00:00 to 2026-12-11 23:57:00
 [OK] Negative Injury Counts: 0 (Expected: 0)
-[OK] Geographic Data: 92.67% complete (629,218 records with lat/long)
+[OK] Geographic Data: 92.68% complete (630,791 records with lat/long)
 
 ------------------------------------------------------------
 SUMMARY STATISTICS
 ------------------------------------------------------------
 
-Total Injuries: 353,212
-Total Fatalities: 1,839
+Total Injuries: 354,251
+Total Fatalities: 1,840
 Average Injuries per Crash: 0.52
 Unique Boroughs: 5
 
 ------------------------------------------------------------
-OVERALL DATA QUALITY SCORE: 50.0%
-(12/24 columns with >=95% completeness)
+OVERALL DATA QUALITY SCORE: 54.2%
+(13/24 columns with >=95% completeness)
 ============================================================

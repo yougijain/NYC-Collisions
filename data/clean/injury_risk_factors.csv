@@ -1,33 +1,33 @@
 factor,crashes,predicted_rate,observed_rate
-Pedestrian/Bicyclist/Other Pedestrian Error/Confusion,4908,0.8346,0.8392
-Not recorded,2825,0.825,0.8442
-Lost Consciousness,859,0.823,0.7986
-Illnes,741,0.7452,0.7099
-Failure To Yield Right-Of-Way,27973,0.7071,0.7337
-Traffic Control Disregarded,10345,0.6271,0.6461
-Glare,720,0.6128,0.5986
+Pedestrian/Bicyclist/Other Pedestrian Error/Confusion,4920,0.8355,0.8392
+Lost Consciousness,862,0.8239,0.7993
+Not recorded,2826,0.823,0.8443
+Illnes,744,0.7465,0.711
+Failure To Yield Right-Of-Way,28060,0.7077,0.7342
+Traffic Control Disregarded,10359,0.6274,0.6463
+Glare,721,0.6153,0.5992
 Passenger Distraction,1183,0.5343,0.5765
-Unsafe Speed,13492,0.518,0.5104
-View Obstructed/Limited,4009,0.5148,0.5355
-Brakes Defective,1521,0.4737,0.4681
-Driver Inattention/Distraction,94015,0.447,0.4617
-Does Not Apply,86516,0.4384,0.3657
-Aggressive Driving/Road Rage,3256,0.4346,0.4119
-Outside Car Distraction,935,0.4307,0.4107
-Following Too Closely,21780,0.4188,0.4507
-Reaction To Uninvolved Vehicle,4819,0.4097,0.4453
-Fell Asleep,1883,0.4068,0.3999
-Driver Inexperience,8373,0.4013,0.4021
-Alcohol Involvement,7508,0.4004,0.358
-Pavement Slippery,3074,0.3978,0.4216
-Turning Improperly,8776,0.3913,0.4046
-Other Vehicular,14459,0.3402,0.3733
-Tire Failure/Inadequate,623,0.3381,0.3355
-Unsafe Lane Changing,7480,0.3352,0.3791
-Steering Failure,921,0.3286,0.316
-Obstruction/Debris,911,0.3219,0.3535
-Passing Or Lane Usage Improper,15466,0.2992,0.3252
-Unspecified,76458,0.2976,0.3325
-Backing Unsafely,11232,0.238,0.2433
-Passing Too Closely,12526,0.1505,0.1577
-Oversized Vehicle,1597,0.1421,0.1522
+Unsafe Speed,13508,0.5183,0.5105
+View Obstructed/Limited,4024,0.5155,0.5363
+Brakes Defective,1523,0.4767,0.4682
+Driver Inattention/Distraction,94215,0.4476,0.4622
+Aggressive Driving/Road Rage,3259,0.4344,0.4124
+Does Not Apply,87523,0.434,0.3661
+Outside Car Distraction,937,0.4296,0.4098
+Following Too Closely,21797,0.4201,0.4506
+Reaction To Uninvolved Vehicle,4835,0.4106,0.4455
+Fell Asleep,1890,0.4054,0.3995
+Driver Inexperience,8397,0.4026,0.4023
+Pavement Slippery,3078,0.4008,0.4217
+Alcohol Involvement,7521,0.4008,0.3577
+Turning Improperly,8788,0.3912,0.4045
+Other Vehicular,14528,0.3414,0.3734
+Tire Failure/Inadequate,623,0.3394,0.3355
+Unsafe Lane Changing,7488,0.3349,0.3794
+Steering Failure,922,0.3281,0.3156
+Obstruction/Debris,913,0.3219,0.3538
+Passing Or Lane Usage Improper,15488,0.2996,0.3255
+Unspecified,76458,0.2978,0.3325
+Backing Unsafely,11247,0.2386,0.2433
+Passing Too Closely,12540,0.1508,0.1578
+Oversized Vehicle,1600,0.145,0.1519

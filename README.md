@@ -7,7 +7,7 @@
 **[Open the live dashboard →](https://nyc-collisions-current.streamlit.app/)**
 
 <!-- generated:finding-headline -->
-Across **679,005 crashes** since 2020, **1,349 intersections** stand out: people get hurt there more often than the kinds of crashes happening there would predict. At the worst of them, **28 percentage points** more often.
+Across **680,627 crashes** since 2020, **1,361 intersections** stand out: people get hurt there more often than the kinds of crashes happening there would predict. At the worst of them, **28 percentage points** more often.
 <!-- /generated:finding-headline -->
 
 ![The dashboard's landing page: headline figures, the worst intersections, and
@@ -41,7 +41,7 @@ automated traffic counts; joining them on produces a per-vehicle rate for the
 sites they reach. Ranking by that rate gives a substantially different order.
 
 <!-- generated:exposure-lede -->
-Over the 521 sites a counter reaches, the two orderings agree at a rank correlation of only **0.25**.
+Over the 524 sites a counter reaches, the two orderings agree at a rank correlation of only **0.26**.
 <!-- /generated:exposure-lede -->
 
 A site near the top of this list hurts people more often than the kinds of
@@ -73,7 +73,7 @@ Parquet with DuckDB and renders filters, charts and a heatmap over New York.
 
 Coverage starts in January 2020 and grows whenever the source publishes, which it does not always do.
 <!-- generated:dataset-headline -->
-The current build holds **679,005 crashes** through **2026-12-04**. Of those, 264,679 (39.0%) injured or killed somebody: 353,212 people injured, 1,839 killed. Borough is known for 95.0% of them, against 73.6% as the source ships it.
+The current build holds **680,627 crashes** through **2026-12-11**. Of those, 265,463 (39.0%) injured or killed somebody: 354,251 people injured, 1,840 killed. Borough is known for 95.0% of them, against 73.7% as the source ships it.
 <!-- /generated:dataset-headline -->
 
 `scripts/check_freshness.py` asks the source for its own newest crash on
@@ -160,9 +160,9 @@ calibration saw:
 <!-- generated:model-metrics -->
 | Predictor | ROC-AUC | Brier | Log loss | Mean predicted | Brier skill |
 |---|---|---|---|---|---|
-| Borough × hour base rate | 0.5422 | 0.2505 | 0.6947 | 0.371 | — |
-| Gradient boosting (uncalibrated) | 0.7974 | 0.1837 | 0.5447 | 0.391 | +26.7% |
-| **Gradient boosting** | **0.7974** | **0.1804** | **0.5368** | **0.449** | **+28.0%** |
+| Borough × hour base rate | 0.5425 | 0.2506 | 0.6949 | 0.371 | — |
+| Gradient boosting (uncalibrated) | 0.7980 | 0.1838 | 0.5448 | 0.389 | +26.7% |
+| **Gradient boosting** | **0.7980** | **0.1801** | **0.5362** | **0.447** | **+28.1%** |
 
 Observed injury rate on the test fold: 0.443.
 <!-- /generated:model-metrics -->
@@ -213,17 +213,17 @@ second tab turns it into a list of intersections, ranked by one claim:
 > themselves account for
 
 <!-- generated:watchlist-headline -->
-**1,349 intersections** with at least 25 crashes between 2022-01-01 and 2026-12-04 qualify, over 455,524 scored crashes. The worst sits **27.8 points** above what its crash mix predicts; the top decile sits 13.7 points above. 132 clear z = 1.96, against roughly 34 expected from chance across that many sites. The head of the list is signal. The tail is a screening queue.
+**1,361 intersections** with at least 25 crashes between 2022-01-01 and 2026-12-11 qualify, over 457,146 scored crashes. The worst sits **27.5 points** above what its crash mix predicts; the top decile sits 13.8 points above. 133 clear z = 1.96, against roughly 34 expected from chance across that many sites. The head of the list is signal. The tail is a screening queue.
 <!-- /generated:watchlist-headline -->
 
 <!-- generated:watchlist-examples -->
 | Intersection | Borough | Crashes | Injured | Expected | Excess |
 |---|---|---|---|---|---|
-| 2 Avenue @ East 40 Street | Manhattan | 31 | 87.1% | 59.2% | +27.8 pts |
-| University Avenue @ West Kingsbridge Road | Bronx | 25 | 80.0% | 51.7% | +28.1 pts |
-| Belt Parkway @ Knapp Street | Brooklyn | 37 | 70.3% | 42.8% | +27.3 pts |
-| Avenue D @ Kings Highway | Brooklyn | 42 | 76.2% | 51.5% | +24.6 pts |
-| Avenue J @ East 92 Street | Brooklyn | 31 | 74.2% | 46.5% | +27.6 pts |
+| 2 Avenue @ East 40 Street | Manhattan | 31 | 87.1% | 59.4% | +27.5 pts |
+| University Avenue @ West Kingsbridge Road | Bronx | 25 | 80.0% | 51.3% | +28.4 pts |
+| Belt Parkway @ Knapp Street | Brooklyn | 37 | 70.3% | 42.7% | +27.4 pts |
+| Avenue D @ Kings Highway | Brooklyn | 42 | 76.2% | 51.3% | +24.7 pts |
+| Avenue J @ East 92 Street | Brooklyn | 31 | 74.2% | 46.6% | +27.4 pts |
 <!-- /generated:watchlist-examples -->
 
 Three things make that number mean something:
@@ -231,7 +231,7 @@ Three things make that number mean something:
 - **Sites are keyed direction-free.** "A and B" and "B and A" are one
   junction.
   <!-- generated:watchlist-scope -->
-  Keying sites direction-free merges 67,081 apparent intersections into 41,462 real ones. The current build lists 1,349 of them, over 455,524 scored crashes from 2022-01-01 to 2026-12-04, with 132 above z = 1.96 against roughly 34 expected by chance.
+  Keying sites direction-free merges 67,140 apparent intersections into 41,485 real ones. The current build lists 1,361 of them, over 457,146 scored crashes from 2022-01-01 to 2026-12-11, with 133 above z = 1.96 against roughly 34 expected by chance.
   <!-- /generated:watchlist-scope -->
 - **Every score is out of sample.** Scoring a crash with a model that trained
   on it shrinks its residual, and the residual is the entire product. Each
@@ -244,11 +244,11 @@ Three things make that number mean something:
 ### What the list establishes, and what it does not
 
 <!-- generated:false-discovery -->
-Testing 1,349 intersections at once, 132 clear z = 1.96 where chance alone would produce about 34 -- an excess of roughly 98 sites. That is the argument for the list.
+Testing 1,361 intersections at once, 133 clear z = 1.96 where chance alone would produce about 34 -- an excess of roughly 99 sites. That is the argument for the list.
 
-It is not an argument for any single entry on it. Under Benjamini-Hochberg at q = 0.05, **0 of 1,349 survive** (Bonferroni: 0); the largest z anywhere is 3.88, smallest p 5.3e-05. So the ranking is a screening queue whose head is worth a site visit, not a list of 132 established hazards.
+It is not an argument for any single entry on it. Under Benjamini-Hochberg at q = 0.05, **0 of 1,361 survive** (Bonferroni: 0); the largest z anywhere is 3.86, smallest p 5.8e-05. So the ranking is a screening queue whose head is worth a site visit, not a list of 133 established hazards.
 
-The lower tail says the same thing from the other side. 70 sites sit more than 1.96 standard errors *below* expectation, also against about 34 by chance, so site-level variation is real in both directions and the upper tail is the larger half of it, not the whole story. The test is one-sided because the question is which junctions are worse than their crashes explain; the count below is what keeps that from being mistaken for a claim that the city is uniformly safe elsewhere.
+The lower tail says the same thing from the other side. 76 sites sit more than 1.96 standard errors *below* expectation, also against about 34 by chance, so site-level variation is real in both directions and the upper tail is the larger half of it, not the whole story. The test is one-sided because the question is which junctions are worse than their crashes explain; the count below is what keeps that from being mistaken for a claim that the city is uniformly safe elsewhere.
 <!-- /generated:false-discovery -->
 
 The dashboard draws this as a funnel plot: crash count against excess, with
@@ -260,7 +260,7 @@ The same scoring produces the factor table, the part a non-technical
 reader repeats back.
 
 <!-- generated:factor-examples -->
-Crashes where the officer wrote *Pedestrian/Bicyclist/Other Pedestrian Error/Confusion* injure someone 83.5% of the time, against 14.2% for *Oversized Vehicle*. Predicted and observed track within a couple of points across all 32 factors. That agreement is the calibration check worth trusting most.
+Crashes where the officer wrote *Pedestrian/Bicyclist/Other Pedestrian Error/Confusion* injure someone 83.5% of the time, against 14.5% for *Oversized Vehicle*. Predicted and observed track within a couple of points across all 32 factors. That agreement is the calibration check worth trusting most.
 <!-- /generated:factor-examples -->
 
 ```bash
@@ -276,11 +276,11 @@ flagging in 2025. So `models/backtest.py` splits the window and checks.
 <!-- generated:backtest-finding -->
 Ranked on **2022–2023** alone, then checked against **2024–2026**, over the 274 sites with at least 20 scored crashes in both windows.
 
-**The ranking does predict the future.** Early excess and late excess correlate at a Spearman of **0.2489**, against a permutation null of -0.0015 ± 0.0607 (p = 0.0005). Of the top 50 sites, 74% were still above expectation in the later window against a 58% base rate, a 1.27x lift, and they averaged +5.3 points of excess against +1.8 for the rest.
+**The ranking does predict the future.** Early excess and late excess correlate at a Spearman of **0.2491**, against a permutation null of -0.0001 ± 0.0619 (p = 0.0005). Of the top 50 sites, 72% were still above expectation in the later window against a 58% base rate, a 1.24x lift, and they averaged +5.2 points of excess against +1.8 for the rest.
 
-**What it does not show is that the model earns its place.** Sorting the same sites by raw injury rate, with no model at all, predicts late excess at **0.257** — a tie at this split. Across 8 split-and-threshold combinations the crash-mix adjustment beats the naive ordering in 2 of them and loses in 6, so the comparison is not stable enough to claim either way.
+**What it does not show is that the model earns its place.** Sorting the same sites by raw injury rate, with no model at all, predicts late excess at **0.2565** — a tie at this split. Across 8 split-and-threshold combinations the crash-mix adjustment beats the naive ordering in 3 of them and loses in 5, so the comparison is not stable enough to claim either way.
 
-**Partial pooling corrects the size of each estimate, not the order.** Shrinking each site's excess toward the citywide mean — a typical site keeps 34% of its deviation, since sites truly differ by about 6.0 points against 8.4 of noise in one site's estimate — predicts late excess at **0.2447**, against 0.2546 for raw injury rates pooled the same way. Across 5 model seeds the gain from pooling averages -0.0031 ± 0.0008, and it improves the ordering in 1 of 8 split-and-threshold combinations; the pooled model beats the pooled naive ordering in 3. What pooling does fix is calibration: the top 50 sites by raw excess kept 35% of it in the later window, while their pooled estimates kept 93%. The pooled excess, published beside the raw one, is the number to read as a site's expected excess. Full table in [`reports/backtest/results.md`](reports/backtest/results.md).
+**Partial pooling corrects the size of each estimate, not the order.** Shrinking each site's excess toward the citywide mean — a typical site keeps 34% of its deviation, since sites truly differ by about 6.0 points against 8.4 of noise in one site's estimate — predicts late excess at **0.2465**, against 0.2549 for raw injury rates pooled the same way. Across 5 model seeds the gain from pooling averages -0.0036 ± 0.0010, and it improves the ordering in 0 of 8 split-and-threshold combinations; the pooled model beats the pooled naive ordering in 4. What pooling does fix is calibration: the top 50 sites by raw excess kept 34% of it in the later window, while their pooled estimates kept 88%. The pooled excess, published beside the raw one, is the number to read as a site's expected excess. Full table in [`reports/backtest/results.md`](reports/backtest/results.md).
 <!-- /generated:backtest-finding -->
 
 The comparison is only fair because the model never sees where a crash
@@ -307,11 +307,11 @@ portal. `models/exposure.py` joins them on, so the gap between the two
 questions can be put in numbers instead of in a disclaimer.
 
 <!-- generated:exposure-coverage -->
-NYC DOT's automated traffic counts reach **521 of the 1,330 located sites** (39.2%): a recorder within 150m whose location text names one of the junction's own streets. Those sites see a median 13,683 vehicles a day past the counter, and a median 0.807 crashes that hurt someone per million vehicles.
+NYC DOT's automated traffic counts reach **524 of the 1,342 located sites** (39.1%): a recorder within 150m whose location text names one of the junction's own streets. Those sites see a median 13,671 vehicles a day past the counter, and a median 0.802 crashes that hurt someone per million vehicles.
 
-Ranking them by that rate rather than by crash mix gives a substantially different order — the two agree at a Spearman correlation of **0.254**. That is the distance between the two questions, in a number.
+Ranking them by that rate rather than by crash mix gives a substantially different order — the two agree at a Spearman correlation of **0.261**. That is the distance between the two questions, in a number.
 
-It is also why the watchlist is not re-ranked by it. A recorder sits on one segment rather than across a junction, and 415 of the matched counters cover a single direction, roughly half the traffic on a two-way street; sort by crashes per vehicle and the head of the list is whichever junction has the most under-measured traffic. Counts are a median 10 years old, the oldest from 2007. So every row carries a grade for how much weight it can take — 54 high (the counter names both streets and covers both directions), 227 medium, 240 low — and the ranking stays with the crash-mix residual, which covers every site rather than a third of them.
+It is also why the watchlist is not re-ranked by it. A recorder sits on one segment rather than across a junction, and 418 of the matched counters cover a single direction, roughly half the traffic on a two-way street; sort by crashes per vehicle and the head of the list is whichever junction has the most under-measured traffic. Counts are a median 10 years old, the oldest from 2007. So every row carries a grade for how much weight it can take — 54 high (the counter names both streets and covers both directions), 230 medium, 240 low — and the ranking stays with the crash-mix residual, which covers every site rather than a third of them.
 <!-- /generated:exposure-coverage -->
 
 Read the list as what it is: sites whose crashes injure people more often than
