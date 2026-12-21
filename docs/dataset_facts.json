@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-15T03:53:52+00:00",
+  "generated_at": "2026-12-21T17:04:06+00:00",
   "source": {
     "name": "NYC Open Data - Motor Vehicle Collisions: Crashes (h9gi-nx95)",
     "url": "https://data.cityofnewyork.us/Public-Safety/Motor-Vehicle-Collisions-Crashes/h9gi-nx95"
   },
-  "rows": 680627,
+  "rows": 682311,
   "first_crash": "2020-01-01 00:00:00",
-  "last_crash": "2026-12-11 23:57:00",
+  "last_crash": "2026-12-18 23:54:00",
   "boroughs": 5,
-  "people_injured": 354251,
-  "people_killed": 1840,
-  "injury_crashes": 265463,
-  "injury_crash_rate": 0.39,
-  "geolocated_rate": 0.9268,
-  "at_intersection_rate": 0.501,
-  "borough_known_at_source": 0.7368,
-  "borough_known_after_resolution": 0.95,
+  "people_injured": 355281,
+  "people_killed": 1842,
+  "injury_crashes": 266248,
+  "injury_crash_rate": 0.3902,
+  "geolocated_rate": 0.9269,
+  "at_intersection_rate": 0.5011,
+  "borough_known_at_source": 0.7374,
+  "borough_known_after_resolution": 0.9501,
   "dataset_version": 5,
-  "built_at": "2026-12-15T03:46:49.399957+00:00"
+  "built_at": "2026-12-21T16:57:00.624412+00:00"
 }

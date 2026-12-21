@@ -9,100 +9,100 @@
   "late_window": {
     "from": 2024,
     "to": 2026,
-    "sites": 800
+    "sites": 813
   },
   "sites_in_both": 274,
   "predictors": [
     {
       "predictor": "model excess",
       "target": "late excess",
-      "spearman": 0.2491
+      "spearman": 0.2482
     },
     {
       "predictor": "model excess, pooled",
       "target": "late excess",
-      "spearman": 0.2465
+      "spearman": 0.2459
     },
     {
       "predictor": "model excess, lower 95%",
       "target": "late excess",
-      "spearman": 0.2351
+      "spearman": 0.2343
     },
     {
       "predictor": "observed injury rate",
       "target": "late excess",
-      "spearman": 0.2565
+      "spearman": 0.2556
     },
     {
       "predictor": "observed injury rate, pooled",
       "target": "late excess",
-      "spearman": 0.2549
+      "spearman": 0.2536
     },
     {
       "predictor": "crash count",
       "target": "late excess",
-      "spearman": -0.0106
+      "spearman": -0.0083
     },
     {
       "predictor": "model excess",
       "target": "late injury rate",
-      "spearman": 0.237
+      "spearman": 0.2376
     },
     {
       "predictor": "model excess, pooled",
       "target": "late injury rate",
-      "spearman": 0.2308
+      "spearman": 0.2321
     },
     {
       "predictor": "model excess, lower 95%",
       "target": "late injury rate",
-      "spearman": 0.2079
+      "spearman": 0.2077
     },
     {
       "predictor": "observed injury rate",
       "target": "late injury rate",
-      "spearman": 0.4523
+      "spearman": 0.4511
     },
     {
       "predictor": "observed injury rate, pooled",
       "target": "late injury rate",
-      "spearman": 0.4479
+      "spearman": 0.4467
     },
     {
       "predictor": "crash count",
       "target": "late injury rate",
-      "spearman": -0.0922
+      "spearman": -0.0916
     }
   ],
   "headline": {
-    "observed": 0.2491,
+    "observed": 0.2482,
     "null_mean": -0.0001,
     "null_sd": 0.0619,
-    "null_p95": 0.1009,
+    "null_p95": 0.0991,
     "p_value": 0.0005,
     "permutations": 2000
   },
   "naive_headline": {
-    "observed": 0.2565,
+    "observed": 0.2556,
     "null_mean": -0.0009,
-    "null_sd": 0.0612,
-    "null_p95": 0.1006,
+    "null_sd": 0.0613,
+    "null_p95": 0.1016,
     "p_value": 0.0005,
     "permutations": 2000
   },
   "pooled_headline": {
-    "observed": 0.2465,
+    "observed": 0.2459,
     "null_mean": -0.0001,
     "null_sd": 0.0619,
-    "null_p95": 0.0996,
+    "null_p95": 0.0992,
     "p_value": 0.0005,
     "permutations": 2000
   },
   "pooled_naive_headline": {
-    "observed": 0.2549,
+    "observed": 0.2536,
     "null_mean": -0.0011,
     "null_sd": 0.0613,
-    "null_p95": 0.0999,
+    "null_p95": 0.1,
     "p_value": 0.0005,
     "permutations": 2000
   },
@@ -125,108 +125,108 @@
       "decile": 1,
       "sites": 28,
       "early_excess": -0.1619,
-      "late_excess": -0.0326,
-      "late_injury_rate": 0.4417
+      "late_excess": -0.0334,
+      "late_injury_rate": 0.4401
     },
     {
       "decile": 2,
       "sites": 27,
       "early_excess": -0.0978,
-      "late_excess": 0.0068,
-      "late_injury_rate": 0.4884
+      "late_excess": 0.0074,
+      "late_injury_rate": 0.4888
     },
     {
       "decile": 3,
       "sites": 27,
       "early_excess": -0.0623,
-      "late_excess": 0.0241,
-      "late_injury_rate": 0.5217
+      "late_excess": 0.0239,
+      "late_injury_rate": 0.5216
     },
     {
       "decile": 4,
       "sites": 28,
       "early_excess": -0.0325,
-      "late_excess": 0.0195,
-      "late_injury_rate": 0.48
+      "late_excess": 0.0184,
+      "late_injury_rate": 0.4793
     },
     {
       "decile": 5,
       "sites": 27,
       "early_excess": -0.0075,
-      "late_excess": 0.0262,
+      "late_excess": 0.026,
       "late_injury_rate": 0.5398
     },
     {
       "decile": 6,
       "sites": 27,
       "early_excess": 0.0165,
-      "late_excess": 0.0307,
-      "late_injury_rate": 0.5212
+      "late_excess": 0.0315,
+      "late_injury_rate": 0.5219
     },
     {
       "decile": 7,
       "sites": 28,
       "early_excess": 0.0476,
-      "late_excess": 0.0323,
-      "late_injury_rate": 0.5172
+      "late_excess": 0.032,
+      "late_injury_rate": 0.5174
     },
     {
       "decile": 8,
       "sites": 27,
       "early_excess": 0.081,
-      "late_excess": 0.0212,
+      "late_excess": 0.0217,
       "late_injury_rate": 0.5242
     },
     {
       "decile": 9,
       "sites": 27,
       "early_excess": 0.1173,
-      "late_excess": 0.0514,
-      "late_injury_rate": 0.5372
+      "late_excess": 0.0512,
+      "late_injury_rate": 0.5381
     },
     {
       "decile": 10,
       "sites": 28,
       "early_excess": 0.1853,
-      "late_excess": 0.0653,
-      "late_injury_rate": 0.5703
+      "late_excess": 0.0636,
+      "late_injury_rate": 0.5682
     }
   ],
   "shortlist": {
     "top_n": 50,
     "still_above_expectation": 0.72,
-    "base_rate": 0.5803,
-    "lift": 1.241,
-    "mean_late_excess": 0.0516,
+    "base_rate": 0.5766,
+    "lift": 1.249,
+    "mean_late_excess": 0.0503,
     "mean_late_excess_rest": 0.0184
   },
   "pooled_shortlist": {
     "top_n": 50,
     "still_above_expectation": 0.7,
-    "base_rate": 0.5803,
-    "lift": 1.206,
-    "mean_late_excess": 0.0535,
+    "base_rate": 0.5766,
+    "lift": 1.214,
+    "mean_late_excess": 0.0523,
     "mean_late_excess_rest": 0.0179
   },
   "shrinkage": {
     "top_n_early_excess": 0.1495,
-    "top_n_late_excess": 0.0516,
-    "retained": 0.345
+    "top_n_late_excess": 0.0503,
+    "retained": 0.336
   },
   "pooled_fade": {
     "top_n_pooled_early_excess": 0.0606,
-    "top_n_late_excess": 0.0535,
-    "retained": 0.884
+    "top_n_late_excess": 0.0523,
+    "retained": 0.863
   },
   "sensitivity": [
     {
       "split_year": 2023,
       "min_window_crashes": 15,
       "sites": 139,
-      "model_excess": 0.1926,
-      "observed_rate": 0.2202,
-      "model_excess_pooled": 0.1787,
-      "observed_rate_pooled": 0.1966,
+      "model_excess": 0.1911,
+      "observed_rate": 0.2169,
+      "model_excess_pooled": 0.1772,
+      "observed_rate_pooled": 0.193,
       "p_value": 0.00599,
       "underpowered": false
     },
@@ -234,11 +234,11 @@
       "split_year": 2023,
       "min_window_crashes": 20,
       "sites": 58,
-      "model_excess": 0.1453,
-      "observed_rate": 0.1476,
-      "model_excess_pooled": 0.1435,
-      "observed_rate_pooled": 0.1302,
-      "p_value": 0.13573,
+      "model_excess": 0.1425,
+      "observed_rate": 0.1384,
+      "model_excess_pooled": 0.1399,
+      "observed_rate_pooled": 0.1201,
+      "p_value": 0.15369,
       "underpowered": false
     },
     {
@@ -250,10 +250,10 @@
     {
       "split_year": 2024,
       "min_window_crashes": 15,
-      "sites": 531,
-      "model_excess": 0.2663,
-      "observed_rate": 0.2819,
-      "model_excess_pooled": 0.2657,
+      "sites": 532,
+      "model_excess": 0.2661,
+      "observed_rate": 0.2822,
+      "model_excess_pooled": 0.2656,
       "observed_rate_pooled": 0.2811,
       "p_value": 0.002,
       "underpowered": false
@@ -262,10 +262,10 @@
       "split_year": 2024,
       "min_window_crashes": 20,
       "sites": 274,
-      "model_excess": 0.2491,
-      "observed_rate": 0.2565,
-      "model_excess_pooled": 0.2465,
-      "observed_rate_pooled": 0.2549,
+      "model_excess": 0.2482,
+      "observed_rate": 0.2556,
+      "model_excess_pooled": 0.2459,
+      "observed_rate_pooled": 0.2536,
       "p_value": 0.002,
       "underpowered": false
     },
@@ -273,43 +273,43 @@
       "split_year": 2024,
       "min_window_crashes": 25,
       "sites": 150,
-      "model_excess": 0.2911,
-      "observed_rate": 0.2967,
-      "model_excess_pooled": 0.2758,
-      "observed_rate_pooled": 0.2827,
+      "model_excess": 0.2951,
+      "observed_rate": 0.3008,
+      "model_excess_pooled": 0.2799,
+      "observed_rate_pooled": 0.286,
       "p_value": 0.00399,
       "underpowered": false
     },
     {
       "split_year": 2025,
       "min_window_crashes": 15,
-      "sites": 515,
-      "model_excess": 0.2642,
-      "observed_rate": 0.2564,
-      "model_excess_pooled": 0.2541,
-      "observed_rate_pooled": 0.2464,
+      "sites": 526,
+      "model_excess": 0.2666,
+      "observed_rate": 0.2638,
+      "model_excess_pooled": 0.2567,
+      "observed_rate_pooled": 0.254,
       "p_value": 0.002,
       "underpowered": false
     },
     {
       "split_year": 2025,
       "min_window_crashes": 20,
-      "sites": 262,
-      "model_excess": 0.3131,
-      "observed_rate": 0.2504,
-      "model_excess_pooled": 0.3,
-      "observed_rate_pooled": 0.2426,
+      "sites": 265,
+      "model_excess": 0.313,
+      "observed_rate": 0.2533,
+      "model_excess_pooled": 0.3007,
+      "observed_rate_pooled": 0.2462,
       "p_value": 0.002,
       "underpowered": false
     },
     {
       "split_year": 2025,
       "min_window_crashes": 25,
-      "sites": 134,
-      "model_excess": 0.2934,
-      "observed_rate": 0.2663,
-      "model_excess_pooled": 0.2844,
-      "observed_rate_pooled": 0.2485,
+      "sites": 136,
+      "model_excess": 0.3122,
+      "observed_rate": 0.2724,
+      "model_excess_pooled": 0.3016,
+      "observed_rate_pooled": 0.2541,
       "p_value": 0.002,
       "underpowered": false
     }
@@ -319,62 +319,62 @@
     "seeds": 5,
     "predictors": {
       "model excess": {
-        "mean": 0.2515,
+        "mean": 0.2511,
         "sd": 0.0024,
-        "min": 0.2491,
-        "max": 0.2546
+        "min": 0.2482,
+        "max": 0.2539
       },
       "model excess, pooled": {
         "mean": 0.2478,
-        "sd": 0.0025,
-        "min": 0.246,
-        "max": 0.2519
+        "sd": 0.0024,
+        "min": 0.2459,
+        "max": 0.2511
       },
       "model excess, lower 95%": {
-        "mean": 0.2386,
-        "sd": 0.0037,
-        "min": 0.2351,
-        "max": 0.2445
+        "mean": 0.2381,
+        "sd": 0.0036,
+        "min": 0.2343,
+        "max": 0.2435
       },
       "observed injury rate": {
-        "mean": 0.2559,
-        "sd": 0.0028,
-        "min": 0.2526,
-        "max": 0.2599
+        "mean": 0.2552,
+        "sd": 0.0029,
+        "min": 0.2517,
+        "max": 0.2592
       },
       "observed injury rate, pooled": {
-        "mean": 0.2537,
-        "sd": 0.0029,
-        "min": 0.2504,
-        "max": 0.2576
+        "mean": 0.2527,
+        "sd": 0.0031,
+        "min": 0.2488,
+        "max": 0.2566
       },
       "crash count": {
-        "mean": -0.0106,
-        "sd": 0.0014,
-        "min": -0.0126,
-        "max": -0.0086
+        "mean": -0.0083,
+        "sd": 0.0002,
+        "min": -0.0085,
+        "max": -0.0079
       }
     },
     "comparisons": {
       "pooling, model": {
-        "mean": -0.0036,
+        "mean": -0.0032,
         "sd": 0.001,
-        "min": -0.0049,
-        "max": -0.0026,
+        "min": -0.0044,
+        "max": -0.002,
         "wins": 0
       },
       "model vs naive, pooled": {
-        "mean": -0.0059,
-        "sd": 0.0045,
-        "min": -0.0115,
-        "max": 0.0006,
+        "mean": -0.0049,
+        "sd": 0.0048,
+        "min": -0.0106,
+        "max": 0.0023,
         "wins": 1
       },
       "model vs naive, raw": {
-        "mean": -0.0044,
-        "sd": 0.0042,
-        "min": -0.0099,
-        "max": 0.0008,
+        "mean": -0.0042,
+        "sd": 0.0044,
+        "min": -0.0098,
+        "max": 0.0014,
         "wins": 1
       }
     }
@@ -382,6 +382,6 @@
   "dataset": {
     "name": "collisions.parquet",
     "dataset_version": 5,
-    "built_at": "2026-12-15T03:46:49.399957+00:00"
+    "built_at": "2026-12-21T16:57:00.624412+00:00"
   }
 }

@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-15",
-  "dataset_latest": "2026-12-11",
-  "source_latest": "2026-12-11",
-  "dataset_age_days": 4,
-  "source_silent_days": 4,
+  "checked_at": "2026-12-21",
+  "dataset_latest": "2026-12-18",
+  "source_latest": "2026-12-18",
+  "dataset_age_days": 3,
+  "source_silent_days": 3,
   "behind_source_days": 0,
   "source_quiet": false,
   "pipeline_behind": false,
-  "headline": "Current with the source, which has crashes through 11 December 2026."
+  "headline": "Current with the source, which has crashes through 18 December 2026."
 }
