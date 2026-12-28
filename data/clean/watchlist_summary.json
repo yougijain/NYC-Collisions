@@ -1,11 +1,11 @@
 {
   "window": {
     "from": "2022-01-01",
-    "to": "2026-12-18"
+    "to": "2026-12-25"
   },
   "min_site_crashes": 25,
-  "intersections_directed": 67207,
-  "intersections_canonical": 41519,
+  "intersections_directed": 67261,
+  "intersections_canonical": 41552,
   "folds": [
     {
       "scored_year": 2022,
@@ -43,36 +43,36 @@
       "scored_year": 2026,
       "train_rows": 515293,
       "calibration_year": 2025,
-      "scored_rows": 81459,
+      "scored_rows": 82965,
       "boosting_rounds": 401,
       "level_shift": -0.1556
     }
   ],
-  "sites": 1369,
-  "scored_crashes": 458830,
-  "crashes_at_listed_sites": 56199,
+  "sites": 1377,
+  "scored_crashes": 460336,
+  "crashes_at_listed_sites": 56596,
   "worst_site": "2 AVENUE @ EAST 40 STREET",
   "worst_excess": 0.2751,
-  "median_excess": 0.017,
-  "top_decile_excess": 0.1374,
+  "median_excess": 0.0166,
+  "top_decile_excess": 0.1367,
   "sites_above_z_95": 135,
-  "sites_above_z_95_by_chance": 34.2,
+  "sites_above_z_95_by_chance": 34.4,
   "false_discovery": {
-    "sites": 1369,
+    "sites": 1377,
     "q": 0.05,
     "above_z_95": 135,
-    "above_z_95_by_chance": 34.2,
-    "below_z_95": 76,
-    "excess_over_chance": 100.8,
+    "above_z_95_by_chance": 34.4,
+    "below_z_95": 75,
+    "excess_over_chance": 100.6,
     "survivors": 0,
     "survivors_bonferroni": 0,
-    "smallest_p": 5.733e-05,
+    "smallest_p": 5.73e-05,
     "largest_z": 3.86,
     "survivor_sites": []
   },
   "dataset": {
     "name": "collisions.parquet",
     "dataset_version": 5,
-    "built_at": "2026-12-21T16:57:00.624412+00:00"
+    "built_at": "2026-12-28T17:55:40.748204+00:00"
   }
 }
